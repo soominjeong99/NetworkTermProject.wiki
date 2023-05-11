@@ -8,7 +8,7 @@ but it is different from ordinary bingo game in that the game is played by stack
 * First player who builds 4-Bingo (4 connected disc in row, column or cross) wins.  
 
 
-## Functions
+# Functions
 This program contains five major functions:
 1. Full standby and chat room
 2. Game invitation
